@@ -1,0 +1,15 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "site",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "C:\\Users\\user\\AppData\\Local\\Temp\\claude\\C--Users-user-Downloads-vemuriabhiram-framer-website\\7430b08c-5bc7-4fba-b1a3-acbb992cdefa\\scratchpad\\server.mjs",
+        "C:\\Users\\user\\Downloads\\vemuriabhiram-framer-website",
+        "8080"
+      ],
+      "port": 8080
+    }
+  ]
+}

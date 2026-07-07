@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node -e ' *)",
+      "Bash(node \"C:\\\\Users\\\\user\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\C--Users-user-Downloads-vemuriabhiram-framer-website\\\\7430b08c-5bc7-4fba-b1a3-acbb992cdefa\\\\scratchpad\\\\patch-slugs2.mjs\")",
+      "Bash(awk 'NR==102' index.html)",
+      "Bash(grep -oiE '\\(https?:\\)?//[a-z0-9.]*framer[a-z0-9.]*[^\" <]*')",
+      "Bash(awk 'NR>=461 && NR<=464' index.html)",
+      "Bash(grep -oiE '\\(https?:\\)?//[a-z0-9.]*framer[a-z0-9.]*[^\" <\\\\\\\\]*')",
+      "Bash(node \"C:\\\\Users\\\\user\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\C--Users-user-Downloads-vemuriabhiram-framer-website\\\\7430b08c-5bc7-4fba-b1a3-acbb992cdefa\\\\scratchpad\\\\remove-livelink.mjs\")",
+      "Bash(node \"C:\\\\Users\\\\user\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\C--Users-user-Downloads-vemuriabhiram-framer-website\\\\7430b08c-5bc7-4fba-b1a3-acbb992cdefa\\\\scratchpad\\\\refine-livelink-css.mjs\")"
+    ]
+  }
+}
